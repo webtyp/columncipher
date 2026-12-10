@@ -1,0 +1,7 @@
+{
+  "languages": ["es", "zh", "hi", "ar", "pt", "fr", "de", "ru"],
+  "keys": {
+    "columncipher: Wrap needs a Sealer (on a device, keyring/browser.OpenSealer)": ["columncipher: Wrap necesita un Sealer (en un dispositivo, keyring/browser.OpenSealer)", "columncipher: Wrap 需要一个 Sealer（在设备上使用 keyring/browser.OpenSealer）", "columncipher: Wrap को एक Sealer की आवश्यकता है (डिवाइस पर, keyring/browser.OpenSealer)", "columncipher: يحتاج Wrap إلى Sealer (على الجهاز، keyring/browser.OpenSealer)", "columncipher: Wrap precisa de um Sealer (em um dispositivo, keyring/browser.OpenSealer)", "columncipher: Wrap nécessite un Sealer (sur un appareil, keyring/browser.OpenSealer)", "columncipher: Wrap benötigt einen Sealer (auf einem Gerät, keyring/browser.OpenSealer)", "columncipher: Wrap требуется Sealer (на устройстве, keyring/browser.OpenSealer)"],
+    "columncipher: Wrap needs the storage.Conn to seal": ["columncipher: Wrap necesita la storage.Conn para sellar", "columncipher: Wrap 需要用于密封的 storage.Conn", "columncipher: सील करने के लिए Wrap को storage.Conn की आवश्यकता है", "columncipher: يحتاج Wrap إلى storage.Conn للختم", "columncipher: Wrap precisa da storage.Conn para selar", "columncipher: Wrap nécessite la storage.Conn pour sceller", "columncipher: Wrap benötigt die storage.Conn zum Versiegeln", "columncipher: Wrap требуется storage.Conn для запечатывания"]
+  }
+}
