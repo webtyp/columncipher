@@ -5,8 +5,8 @@ go 1.27.4
 replace webtyp.com/columncipher => ../
 
 require (
-	webtyp.com/columncipher v0.0.2
-	webtyp.com/model v0.2.34
+	webtyp.com/columncipher v0.0.3
+	webtyp.com/model v0.2.35
 	webtyp.com/orm v0.12.69
 	webtyp.com/storage v0.2.12
 )
