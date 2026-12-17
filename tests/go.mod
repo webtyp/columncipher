@@ -5,10 +5,10 @@ go 1.27.4
 replace webtyp.com/columncipher => ../
 
 require (
-	webtyp.com/columncipher v0.0.5
-	webtyp.com/model v0.2.35
+	webtyp.com/columncipher v0.0.6
+	webtyp.com/model v0.2.36
 	webtyp.com/orm v0.12.75
-	webtyp.com/storage v0.2.14
+	webtyp.com/storage v0.2.16
 )
 
 require (
