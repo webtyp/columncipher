@@ -8,7 +8,7 @@ require (
 	webtyp.com/columncipher v0.0.3
 	webtyp.com/model v0.2.35
 	webtyp.com/orm v0.12.69
-	webtyp.com/storage v0.2.12
+	webtyp.com/storage v0.2.14
 )
 
 require (
