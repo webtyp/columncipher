@@ -10,7 +10,7 @@ A stolen device must not expose clinical or personal text stored in its local da
 ## Before You Start
 
 - Fields to seal are marked on the schema with `DB: &model.FieldDB{EncryptedOnDevice: true}` (text or blob only).
-- A `columncipher.Sealer` implementation (in the browser, `keyring/browser.OpenSealer`).
+- A `columncipher.Sealer` implementation (in the browser, `keyring/frontend.OpenSealer`).
 
 ## Step-by-Step Guide
 

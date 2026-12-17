@@ -14,7 +14,7 @@ import (
 )
 
 // reverseSealer is the test's Sealer: it marks and reverses the bytes, so a sealed value is recognisable and
-// reversible, and a value it did not seal fails to open. The real one is keyring/browser.Sealer (tested there).
+// reversible, and a value it did not seal fails to open. The real one is keyring/frontend.Sealer (tested there).
 type reverseSealer struct{}
 
 const sealMark = "SEALED:"

@@ -8,7 +8,7 @@ import (
 	"webtyp.com/storage"
 )
 
-// Sealer encrypts and decrypts one value. On a device it is the person's keyring/browser.Sealer.
+// Sealer encrypts and decrypts one value. On a device it is the person's keyring/frontend.Sealer.
 type Sealer interface {
 	Seal(plain []byte) ([]byte, error)
 	Open(sealed []byte) ([]byte, error)
@@ -16,7 +16,7 @@ type Sealer interface {
 
 const (
 	errNoConn     = "columncipher: Wrap needs the storage.Conn to seal"
-	errNoSealer   = "columncipher: Wrap needs a Sealer (on a device, keyring/browser.OpenSealer)"
+	errNoSealer   = "columncipher: Wrap needs a Sealer (on a device, keyring/frontend.OpenSealer)"
 	errCondition  = "columncipher: a query cannot filter or sort by a field encrypted on the device: "
 	errPlainValue = "columncipher: a field encrypted on the device holds a value that was never sealed: "
 	errKind       = "columncipher: only text or blob fields can be encrypted on the device: "
@@ -26,7 +26,7 @@ const (
 // Wrap returns inner with the fields marked EncryptedOnDevice sealed by s. When inner has transactions
 // (storage.TxExecutor), so does the result.
 //
-//	local, err := columncipher.Wrap(idb, sealer) // idb from indexdb.New, sealer from keyring/browser.OpenSealer
+//	local, err := columncipher.Wrap(idb, sealer) // idb from indexdb.New, sealer from keyring/frontend.OpenSealer
 func Wrap(inner storage.Conn, s Sealer) (storage.Conn, error) {
 	if inner == nil {
 		return nil, fmt.Err(errNoConn)
