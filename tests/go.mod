@@ -7,7 +7,7 @@ replace webtyp.com/columncipher => ../
 require (
 	webtyp.com/columncipher v0.0.6
 	webtyp.com/model v0.2.36
-	webtyp.com/orm v0.12.79
+	webtyp.com/orm v0.12.80
 	webtyp.com/storage v0.2.16
 )
 
@@ -15,8 +15,8 @@ require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/crud v0.0.56 // indirect
-	webtyp.com/definitioncheck v0.0.18 // indirect
+	webtyp.com/crud v0.0.57 // indirect
+	webtyp.com/definitioncheck v0.0.19 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
 	webtyp.com/files v0.0.4 // indirect
