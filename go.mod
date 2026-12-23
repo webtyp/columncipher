@@ -5,6 +5,6 @@ go 1.27.4
 require (
 	webtyp.com/base64 v0.0.6
 	webtyp.com/fmt v1.0.5
-	webtyp.com/model v0.2.36
-	webtyp.com/storage v0.2.16
+	webtyp.com/model v0.2.38
+	webtyp.com/storage v0.2.17
 )
